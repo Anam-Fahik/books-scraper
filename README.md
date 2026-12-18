@@ -17,8 +17,6 @@ Scraper/
 └── .gitignore
 ```
 
-The `scraper/` folder is the local Python virtual environment and is not tracked.
-
 ## Setup
 
 ```powershell
@@ -90,7 +88,3 @@ db.books.aggregate([
 - Fixed `BooksPipeline.process_item` signature (`spider` argument).
 - Fixed spacing typo in `items.py` (`scrapy.Field()`).
 - Documented MongoDB usage, verification and duplicate cleanup in this README.
-
-## Roadmap
-
-- [x] MongoDB pipeline to store scraped books
